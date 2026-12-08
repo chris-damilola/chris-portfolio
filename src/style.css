@@ -300,10 +300,19 @@ ul {
 .hero-content h1 {
   max-width: 720px;
   font-family: "Manrope", sans-serif;
-  font-size: clamp(3rem, 6.1vw, 5.2rem);
+  font-size: clamp(2.8rem, 4.8vw, 4.3rem);
   font-weight: 700;
   letter-spacing: -0.075em;
   line-height: 0.99;
+}
+
+.hero-name-pair {
+  white-space: nowrap;
+  word-spacing: 0.2em;
+}
+
+.hero-name-last {
+  display: block;
 }
 
 .hero-content h2 {
@@ -1089,7 +1098,7 @@ button:focus-visible {
   }
 
   .hero-content h1 {
-    font-size: clamp(2.8rem, 6.5vw, 4.5rem);
+    font-size: clamp(2.6rem, 4.8vw, 4rem);
   }
 }
 
@@ -1098,8 +1107,18 @@ button:focus-visible {
     min-height: 72px;
   }
 
+  .brand-logo {
+    order: 1;
+  }
+
+  .nav-actions {
+    order: 2;
+    margin-left: auto;
+  }
+
   .menu-toggle {
     display: inline-grid;
+    order: 3;
   }
 
   .nav-links {
@@ -1188,7 +1207,7 @@ button:focus-visible {
 
   .hero-content h1 {
     margin-inline: auto;
-    font-size: clamp(2.9rem, 12vw, 4.4rem);
+    font-size: clamp(2rem, 8.5vw, 2.5rem);
   }
 
   .hero-description {
@@ -1245,10 +1264,6 @@ button:focus-visible {
     min-height: 37px;
     padding-inline: 12px;
     font-size: 0.71rem;
-  }
-
-  .hero-content h1 {
-    font-size: clamp(2.65rem, 13vw, 3.55rem);
   }
 
   .hero-buttons {
