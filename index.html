@@ -9,7 +9,7 @@
       content="Damilola Olusegun Ogunleye - Backend Developer specializing in Node.js, Express.js, PostgreSQL and MongoDB."
     />
 
-    <meta name="theme-color" content="#111827" />
+    <meta name="theme-color" content="#111713" />
 
     <title>Damilola Ogunleye | Backend Developer</title>
   </head>
@@ -79,6 +79,10 @@
           />
         </div>
         <div class="hero-content">
+          <p class="availability-pill">
+            <span aria-hidden="true"></span>
+            Open to backend opportunities
+          </p>
           <p class="hero-greeting">Hello, I'm</p>
 
           <h1>Damilola Olusegun Ogunleye</h1>
@@ -86,28 +90,26 @@
           <h2>Backend Developer</h2>
 
           <p class="hero-description">
-            I build backend applications and RESTful APIs using Node.js,
-            Express.js, javaScript, and databases such as PostgreSQL and
-            MongoDB. I'm passionate about developing reliable, secure, and
-            scalable server-side solutions while continuously improving my
-            software engineering skills.
+            I build dependable backend applications and REST APIs with
+            JavaScript, Node.js, and Express. I enjoy turning complex problems
+            into reliable services backed by PostgreSQL and MongoDB.
           </p>
 
           <div class="hero-buttons">
-            <a href="#projects" class="btn secondary-btn"> View My Projects </a>
+            <a href="#projects" class="btn primary-btn"> Explore my work </a>
 
-            <a href="#contact" class="btn secondary-btn"> Contact Me </a>
+            <a href="#contact" class="btn secondary-btn"> Get in touch </a>
 
             <a
               href="/Damilola-Ogunleye-Resume.pdf"
-              class="btn secondary-btn"
+              class="btn text-btn"
               download
             >
-              Download My CV
+              Download CV <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <!-- <div class="social-links">
+          <div class="social-links">
             <a
               href="https://github.com/chris-damilola"
               target="_blank"
@@ -123,7 +125,7 @@
             >
               LinkedIn
             </a>
-          </div> -->
+          </div>
         </div>
       </section>
 
@@ -135,7 +137,7 @@
             <h2>About Me</h2>
           </div>
 
-          <div class="about-content">
+          <div class="about-content about-layout">
             <div class="about-text">
               <h3>I'm a Backend Developer</h3>
 
@@ -167,6 +169,26 @@
 
               <a href="#contact" class="btn primary-btn"> Let's Connect </a>
             </div>
+
+            <aside class="about-snapshot" aria-labelledby="about-snapshot-title">
+              <p class="section-subtitle">My focus</p>
+              <h3 id="about-snapshot-title">Thoughtful systems, built to work.</h3>
+
+              <div class="about-fact">
+                <span>01 / BACKEND</span>
+                <p>REST APIs and reliable server-side applications.</p>
+              </div>
+
+              <div class="about-fact">
+                <span>02 / DATA</span>
+                <p>PostgreSQL and MongoDB with Prisma or Mongoose.</p>
+              </div>
+
+              <div class="about-fact">
+                <span>03 / TEAMWORK</span>
+                <p>Git, GitHub and collaborative project work.</p>
+              </div>
+            </aside>
           </div>
         </div>
       </section>
@@ -236,12 +258,25 @@
           <div class="section-heading">
             <p class="section-subtitle">What I've worked on</p>
             <h2>My Projects</h2>
+            <p class="section-description">
+              Backend projects built around useful APIs, thoughtful data
+              models, and real products.
+            </p>
           </div>
 
           <div class="projects-grid">
             <!-- PROJECT 1-->
             <article class="project-card">
+              <div class="project-image-wrapper">
+                <img
+                  src="/images/hotel-reservation-api.png"
+                  alt="Homepage of the hotel reservation product"
+                  class="project-image"
+                />
+              </div>
               <div class="project-info">
+                <span class="project-category">BACKEND API</span>
+
                 <h3>Hotel Reservation API</h3>
 
                 <p>
@@ -252,8 +287,8 @@
                 <div class="project-tech">
                   <span>Node.js</span>
                   <span>Express.js</span>
-                  <span>MongoDB</span>
-                  <span>Mongoose</span>
+                  <span>PostgreSQL</span>
+                  <span>Prisma</span>
                 </div>
                 <div class="project-links">
                   <a
@@ -266,7 +301,7 @@
                   </a>
 
                   <a
-                    href="https://hotel-reservation-api-production.up.railway.app/api-docs"
+                    href="https://hotel-reservation-frontend-smoky.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="live-api-link"
@@ -282,7 +317,7 @@
               <div class="project-image-wrapper">
                 <img
                   src="/images/task-tracking-api.png"
-                  alt="TASK TRACKING API screenshot"
+                  alt="Screenshot of the internal task and ticket tracking API"
                   class="project-image"
                 />
               </div>
@@ -316,7 +351,7 @@
                   </a>
 
                   <a
-                    href="https://task-tracking-frontend-rose.vercel.app/"
+                    href="https://task-tracking-frontend-zeta.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="live-api-link"
@@ -340,61 +375,63 @@
 
           <!-- TECHCRUSH ACADEMY -->
 
-          <div class="experience-card">
-            <div class="experience-header">
-              <div>
-                <h3>Backend Development Training</h3>
-                <h4>Techcrush Academy</h4>
+          <div class="experience-list">
+            <div class="experience-card">
+              <div class="experience-header">
+                <div>
+                  <h3>Backend Development Training</h3>
+                  <h4>Techcrush Academy</h4>
+                </div>
+
+                <span class="experience-date"> Professional Training </span>
               </div>
 
-              <span class="experience-date"> Professional Training </span>
-            </div>
+              <p class="experience-description">
+                Completed backend development training focused on building
+                server-side applications, developing RESTful APIs, working with
+                databases and applying software development practices through
+                practical exercises.
+              </p>
 
-            <p class="experience-description">
-              Completed backend development training focused on building
-              server-side applications, developing RESTful APIs, working with
-              databases and applying software development practices through
-              practical exercises.
-            </p>
-
-            <div class="experience-tags">
-              <span>JavaScript</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>REST APIs</span>
-              <span>MongoDB</span>
-              <span>PostgreSQL</span>
-              <span>Git & GitHub</span>
-            </div>
-
-            <p class="experience-status">Backend Development Training</p>
-          </div>
-
-          <div class="experience-card">
-            <div class="experience-header">
-              <div>
-                <h3>Backend Developer Intern</h3>
-                <h4>HNG Internship — Cohort 14</h4>
+              <div class="experience-tags">
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>REST APIs</span>
+                <span>MongoDB</span>
+                <span>PostgreSQL</span>
+                <span>Git & GitHub</span>
               </div>
 
-              <span class="experience-date"> March 2026 – July 2026 </span>
+              <p class="experience-status">Backend Development Training</p>
             </div>
 
-            <p class="experience-description">
-              Participated in the HNG Internship Cohort 14, gaining practical
-              experience in backend development through structured technical
-              tasks, project work and collaborative software development
-              activities.
-            </p>
+            <div class="experience-card">
+              <div class="experience-header">
+                <div>
+                  <h3>Backend Developer Intern</h3>
+                  <h4>HNG Internship — Cohort 14</h4>
+                </div>
 
-            <div class="experience-tags">
-              <span>Backend Development</span>
-              <span>REST APIs</span>
-              <span>Team Collaboration</span>
-              <span>Git & GitHub</span>
+                <span class="experience-date"> March 2026 – July 2026 </span>
+              </div>
+
+              <p class="experience-description">
+                Participated in the HNG Internship Cohort 14, gaining practical
+                experience in backend development through structured technical
+                tasks, project work and collaborative software development
+                activities.
+              </p>
+
+              <div class="experience-tags">
+                <span>Backend Development</span>
+                <span>REST APIs</span>
+                <span>Team Collaboration</span>
+                <span>Git & GitHub</span>
+              </div>
+
+              <p class="experience-status">Progressed to Stage 5</p>
             </div>
-
-            <p class="experience-status">Progressed to Stage 5</p>
           </div>
         </div>
       </section>
