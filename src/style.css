@@ -788,6 +788,69 @@ ul {
   font-weight: 700;
 }
 
+.experience-card-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  align-items: center;
+  gap: 24px;
+}
+
+.experience-details {
+  min-width: 0;
+}
+
+.experience-certificate {
+  display: grid;
+  height: 150px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--surface-secondary);
+  text-decoration: none;
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.experience-certificate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 320ms ease;
+}
+
+.experience-certificate span {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  padding: 7px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 7px;
+  background: rgba(17, 23, 19, 0.88);
+  color: #f4f4ed;
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.experience-certificate {
+  position: relative;
+}
+
+.experience-certificate:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary-color);
+  box-shadow: 0 14px 34px var(--shadow-color);
+}
+
+.experience-certificate:hover img {
+  transform: scale(1.035);
+}
+
 .education {
   border-top: 1px solid var(--border-color);
   border-bottom: 1px solid var(--border-color);
@@ -1306,6 +1369,15 @@ button:focus-visible {
   .education-header {
     flex-direction: column;
     gap: 7px;
+  }
+
+  .experience-card-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-certificate {
+    width: 100%;
+    height: 190px;
   }
 
   .contact-heading h2 {
